@@ -49,14 +49,20 @@ h1{font-size:clamp(42px,8vw,68px);line-height:1.02;letter-spacing:-.025em;font-w
 .links a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid var(--accent);border-radius:6px;font-weight:500;text-decoration:none}
 .links a:first-child{background:var(--accent);color:var(--on)}
 .links a:hover{text-decoration:underline}
+header{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px 48px;align-items:center}
+.me{display:block;width:100%;height:auto;border-radius:10px;order:1}
+@media(max-width:800px){header{grid-template-columns:minmax(0,1fr)}.me{order:0;width:200px}}
 </style>
 <header class="wrap">
+  <img class="me" src="photos/kieran-lowe.jpg" width="500" height="500" alt="Kieran Lowe smiling, outdoors beside a mountain stream">
+  <div>
   <h1>Kieran Lowe</h1>
   <p class="role">Mechanical engineering student, energy and sustainability</p>
   <p class="intro">I've maintained fast craft in the Singapore Navy, tested wellhead equipment at SLB and supported building services design at Meinhardt. I graduate from the National University of Singapore in May 2027, and I'm looking for a role in shipping, energy or engineering consultancy.</p>
   <div class="links">
     <a href="Kieran-Lowe-Resume.pdf">View resume (PDF)</a>
     <a href="https://www.linkedin.com/in/kieran-lowe-5a7b17262/">LinkedIn</a>
+  </div>
   </div>
 </header>
 
