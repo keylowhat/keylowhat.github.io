@@ -32,8 +32,9 @@ figure img,figure video{display:block;width:100%;height:auto;border-radius:6px}
 .photos img{aspect-ratio:3/4;object-fit:cover}
 figcaption{color:var(--soft);font-size:15px;line-height:1.4;margin-top:8px}
 .two{grid-template-columns:repeat(2,minmax(0,1fr))}.two img,.two video{aspect-ratio:1;object-fit:cover}
+.wide img{aspect-ratio:3/2}
 .team{margin-top:24px}
-@media(max-width:700px){.photos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}.photos figure{flex:0 0 68%;scroll-snap-align:start}}
+@media(max-width:700px){.photos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}.photos figure{flex:0 0 68%;scroll-snap-align:start}.wide figure{flex-basis:86%}}
 @media(max-width:700px){section{grid-template-columns:minmax(0,1fr);gap:18px;padding-block:34px}h2{color:var(--accent)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -155,6 +156,20 @@ header{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px 48px;alig
     <h3>National University of Singapore</h3>
     <p class="meta">Aug 2023 to May 2027</p>
     <p style="margin-top:12px">Bachelor of Engineering (Mechanical), specialising in Energy and Sustainability<br>GPA 4.26 / 5.00</p>
+  </div>
+</section>
+
+<section id="learning">
+  <h2>Further learning</h2>
+  <div>
+    <h3>World Nuclear University–Tsinghua Week</h3>
+    <p class="meta">Short course on the world nuclear industry, Huludao, China, 4 to 10 July 2026</p>
+    <p style="margin-top:12px;max-width:66ch">I joined a week of lectures and site visits on nuclear energy. We covered pressurised water, high-temperature gas-cooled and small modular reactors, along with passive safety, the fuel cycle, radiation protection and waste management.</p>
+    <p style="margin-top:12px;max-width:66ch">My biggest takeaway was that more clean power doesn't automatically mean less fossil fuel. Low-carbon supply has to grow fast enough to meet new demand and replace existing coal and gas.</p>
+    <div class="photos two wide" tabindex="0" role="group" aria-label="Photos from World Nuclear University–Tsinghua Week">
+      <figure><a href="photos/wnu-group.jpg"><img src="photos/wnu-group.jpg" width="1200" height="800" loading="lazy" alt="Kieran Lowe and two other people holding a sign in front of the World Nuclear University–Tsinghua Week banner"></a><figcaption>At World Nuclear University–Tsinghua Week</figcaption></figure>
+      <figure><a href="photos/wnu-cnnp.jpg"><img src="photos/wnu-cnnp.jpg" width="1200" height="800" loading="lazy" alt="Kieran Lowe giving a thumbs up beside the CNNP Liaoning Nuclear Power sign"></a><figcaption>At CNNP Liaoning Nuclear Power</figcaption></figure>
+    </div>
   </div>
 </section>
 
