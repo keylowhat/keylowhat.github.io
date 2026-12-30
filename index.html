@@ -117,13 +117,17 @@ header{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px 48px;alig
 </section>
 
 <style>
-.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;list-style:none;margin:22px 0 0;padding:0}
-.path li{position:relative;padding:14px 14px 0 0;border-top:3px solid var(--line);line-height:1.35}
-.path li::before{content:"";position:absolute;top:-8px;left:0;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--soft)}
-.path .me{border-color:var(--accent);font-weight:700}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:22px 0 0;padding:0}
+.path li{position:relative;margin:0;padding:27px 14px 0 0;line-height:1.35}
+.path li::before,.path li::after{content:"";position:absolute;box-sizing:border-box}
+.path li::before{top:0;left:0;width:17px;height:17px;border-radius:50%;border:3px solid var(--soft)}
+.path li::after{top:7px;left:17px;right:0;height:3px;background:var(--line)}
+.path li:last-child::after{display:none}
+.path .me{font-weight:700}
 .path .me::before{background:var(--accent);border-color:var(--accent)}
+.path .me::after{background:var(--accent)}
 .path small{display:block;font-size:14px;font-weight:500;color:var(--accent);margin-top:3px}
-@media(max-width:700px){.path{grid-template-columns:minmax(0,1fr)}.path li{border-top:0;border-left:3px solid var(--line);padding:0 0 20px 20px}.path li:last-child{border-color:transparent;padding-bottom:0}.path li::before{top:4px;left:-8px}}
+@media(max-width:700px){.path{grid-template-columns:minmax(0,1fr)}.path li{padding:0 0 22px 31px}.path li:last-child{padding-bottom:0}.path li::before{top:3px}.path li::after{top:20px;bottom:-3px;left:7px;right:auto;width:3px;height:auto}}
 </style>
 <section id="project">
   <h2>Final Year Project</h2>
